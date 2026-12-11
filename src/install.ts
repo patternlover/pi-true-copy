@@ -77,7 +77,7 @@ export function verifyTargets(host: Host): string | null {
       methods: [
         ["getActiveSelectionText", 0],
         ["getSelectionBounds", 0],
-        ["getSelectionColumns", 2],
+        ["getSelectionColumns", 3],
         ["getSelectionSourceLine", 1],
         ["getWordSelection", 1],
         ["getLineSelection", 1],
