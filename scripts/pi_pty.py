@@ -27,7 +27,7 @@ QUIET = 0.6
 STARTUP_TIMEOUT = 20.0
 # Settings for pi's first-run screens, so a fresh agent dir starts straight into the chat.
 # Unknown keys are ignored by older pi versions.
-FIRST_RUN_SETTINGS = {"radiusIntroShown": True}
+FIRST_RUN_SETTINGS = {}
 
 REPO = os.environ.get("PI_TRUE_COPY_E2E_REPO") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
